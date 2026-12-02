@@ -19,6 +19,15 @@ github_repos:
   - BioPIM/upmem_llm_framework
   - BioPIM/dpu_kmeans
   - BioPIM/dash-cam
+  - BioPIM/DaPPA
+  - BioPIM/pimCGK
+  - BioPIM/usecase_dpu_alignment
+  - BioPIM/usecase_upvc
+  - BioPIM/usecase_UPIS
+  - BioPIM/usecase_hedges
+  - BioPIM/dpu_demo
+  - BioPIM/pimhash
+  - BioPIM/viral
   - CMU-SAFARI/PIM-Opt
   - CMU-SAFARI/pim-ml
   - CMU-SAFARI/PyGim
