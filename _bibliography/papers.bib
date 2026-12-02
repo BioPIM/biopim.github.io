@@ -1,6 +1,46 @@
 ---
 ---
 
+% TODO replace the preprints with the published versions once the proceedings are out
+
+
+@article{oliveira_dappa_2026,
+      title={DaPPA: A Unified Data-Parallel Programming Framework for Efficient Processing-in-Memory Execution}, 
+      author={Geraldo F. Oliveira and Alain Kohli and David Novo and Ataberk Olgun and A. Giray Yaglikci and Saugata Ghose and Juan Gómez-Luna and Onur Mutlu},
+      year={2026},
+      journal={arXiv},
+      eprint={2310.10168},
+      archivePrefix={arXiv},
+      primaryClass={cs.AR},
+      url={https://arxiv.org/abs/2310.10168}, 
+      abstract={Processing-in-memory (PIM) alleviates data-movement bottlenecks by placing computation near or inside memory. Two general-purpose PIM paradigms are now practical: processing-near-memory (PNM) and processing-using-memory (PUM). Although both target regular, data-intensive, data-parallel workloads, they remain difficult to program because data organization is tightly coupled to computation and differs across substrates. Thus, programmers must manually manage substrate-specific data partitioning, movement, layout, and tiling, preventing program portability across PIM systems. We propose DaPPA (data-parallel processing-in-memory architecture), a programming framework that exposes a single high-level data-parallel pattern interface and retargets it to multiple PIM substrates. The key idea of DaPPA is to decouple the expression of data parallelism from substrate-specific data organization: programmers express computation once using data-parallel patterns and a dataflow interface, while specialized backends automatically generate data orchestration for PNM and multi-level tiling for PUM. We evaluate DaPPA on representative substrates from both PIM paradigms. On the UPMEM PNM system, DaPPA outperforms hand-tuned implementations by 1.6x on average with 95\% fewer lines-of-code, and outperforms the state-of-the-art SimplePIM framework by 1.4x on average with 62\% fewer lines-of-code. On a SIMDRAM-like PUM substrate, DaPPA outperforms the state-of-the-art MIMDRAM compiler by 2.0x on average (up to 6.4x) across 12 workloads. DaPPA can deploy all ten of our PNM workloads, whereas CINM, the closest framework targeting both paradigms, can deploy only three, on which DaPPA is 2.7--6.8x faster.},
+      html={https://arxiv.org/abs/2310.10168}, 
+      pdf={https://arxiv.org/pdf/2310.10168},
+      bibtex_show = true,
+      show_url = true,
+      abbr = {ICCD 2026},
+      doi = {10.48550/arXiv.2310.03400},
+      code = {https://github.com/CMU-SAFARI/dappa},
+}
+
+@article{oliveira_pipedram_2026,
+      title={PipeDRAM: A Data-Transposition-Free Processing-Using-DRAM Architecture with Hardware/Software Pipelining}, 
+      author={Geraldo F. Oliveira and Ataberk Olgun and Ismail Emir Yüksel and F. Nisa Bostancı and Pedro H. E. Becker and Mohammad Sadrosadati and Saugata Ghose and Juan Gómez-Luna and Onur Mutlu},
+      year={2026},
+      eprint={2609.30998},
+      archivePrefix={arXiv},
+      primaryClass={cs.AR},
+      url={https://arxiv.org/abs/2609.30998},
+      abstract={Processing-using-DRAM (PUD) architectures exploit the analog operational properties of DRAM to perform bulk bitwise Boolean and arithmetic operations inside memory arrays by organizing data in a vertical layout, where operand bits are stacked along DRAM columns. However, modern computing systems natively employ a horizontal data layout that preserves the cache line abstraction, leverages spatial locality in row buffers, and enables high memory throughput. This fundamental mismatch forces existing PUD architectures to frequently perform data layout transformations between horizontal and vertical formats, incurring significant performance, energy, and system integration overheads. Our goal is to eliminate data transposition overheads in PUD systems at low cost. To this end, we propose PipeDRAM, a PUD architecture that eliminates the need for runtime data layout transformation, enabling PUD operations directly over horizontally laid-out data. PipeDRAM's key ideas are to (i) deterministically reorganize bits inside each memory request to enable a PUD-friendly data placement within a DRAM array in a horizontal data layout, and (ii) employ a pipeline-based execution model that overlaps bit-dependent and bit-independent in-DRAM operations to exploit bit-level parallelism across the memory array. We compare PipeDRAM to different computing platforms. PipeDRAM provides (i) 11.8x, 11.8x, and 80.4x higher performance and (ii) 25.4x, 3.0x, and 38.0x lower energy consumption than three state-of-the-art PUD systems. PipeDRAM incurs low area cost on top of a DRAM chip (1.86\%) and CPU die (0.05\%). To enable further research on PUD systems, we open-source PipeDRAM at this https URL.},
+      html={https://arxiv.org/abs/2609.30998},
+      pdf={https://arxiv.org/pdf/2609.30998},
+      bibtex_show=true,
+      show_url=true,
+      abbr={MICRO 2026},
+      doi={10.48550/arXiv.2609.30988},
+      code={https://github.com/CMU-SAFARI/pipedram},
+}
+
 @article{sahin_indepth_2026,
       title={In-depth data movement characterization of DNA read mapping algorithms}, 
       author={Berkan Şahin and Ecem İlgün and Klea Zambaku and Can Alkan},
